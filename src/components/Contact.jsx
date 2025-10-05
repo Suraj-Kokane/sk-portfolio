@@ -181,11 +181,11 @@ const Contact = ({ darkMode, toggleDarkMode }) => {
 
           <div className="contact-grid">
             {[
-              { icon: <FaPhone />, title: "Phone", content: "+91 9356091544" },
+              { icon: <FaPhone />, title: "Phone", content: "+91 7620725175" },
               {
                 icon: <FaEnvelope />,
                 title: "Email",
-                content: "vishaldevre528@gmail.com",
+                content: "kokanersuraj123@gmail.com",
               },
               {
                 icon: <FaMapMarkerAlt />,
@@ -215,11 +215,11 @@ const Contact = ({ darkMode, toggleDarkMode }) => {
               {[
                 {
                   icon: <FaInstagram />,
-                  url: "https://www.instagram.com/vishall.1211/",
+                  url: "https://www.instagram.com/suraj_6_4/",
                 },
                 {
                   icon: <FaLinkedin />,
-                  url: "https://www.linkedin.com/in/vishaldevre/",
+                  url: "https://www.linkedin.com/in/suraj-kokane-933393309/",
                 },
                 { icon: <FaFacebook />, url: "https://facebook.com" },
               ].map((social, index) => (

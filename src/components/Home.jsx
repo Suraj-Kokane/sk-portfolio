@@ -438,8 +438,8 @@ const Home = ({ darkMode, toggleDarkMode }) => {
                 Hi, I'm
                 <span className="name-highlight">
                   {" "}
-                  <span className="name-txt-1">V</span>ishal{" "}
-                  <span className="name-txt-2">D</span>evre
+                  <span className="name-txt-1">S</span>uraj{" "}
+                  <span className="name-txt-2">K</span>okane
                 </span>
               </h1>
               <h2

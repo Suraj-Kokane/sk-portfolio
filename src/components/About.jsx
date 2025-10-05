@@ -12,7 +12,7 @@ const About = ({ darkMode, toggleDarkMode }) => {
   const skills = [
     { name: 'HTML', level: 95 },
     { name: 'CSS', level: 90 },
-    { name: 'JavaScript', level: 45 },
+    { name: 'JavaScript', level: 35 },
     { name: 'Python', level: 38 },
     { name: 'React', level: 45 },
     { name: 'Node.js', level: 23 },
@@ -121,7 +121,7 @@ const About = ({ darkMode, toggleDarkMode }) => {
               <div className="about-hero-text">
                 <h1 className="hero-title">Hello!</h1>
                 <p className="hero-subtitle">
-                  I'm <span className="highlight">Vishal Devre</span>, a passionate Full-Stack Web Developer with a passion for building interactive web experiences.
+                  I'm <span className="highlight">Suraj Kokane </span>,a B.Tech 1st-year ECE student with a passion for electronics, communication systems, and full-stack web development. I love exploring how hardware and software can work together to create smarter and more interactive technologies.
                 </p>
                 <div className="hero-description">
                   <p>
@@ -148,11 +148,11 @@ const About = ({ darkMode, toggleDarkMode }) => {
             <div className="bio-details">
               <div className="bio-item">
                 <h3>Name</h3>
-                <p>VISHAL DEVRE</p>
+                <p>SURAJ KOKANE </p>
               </div>
               <div className="bio-item">
                 <h3>Education</h3>
-                <p>BTech in AI & Data Science, SPPU University</p>
+                <p>BTech in ECE , SPPU University</p>
               </div>
               <div className="bio-item">
                 <h3>HSC</h3>

@@ -46,7 +46,7 @@
 .navbar-logo img {
   position: absolute;
   height: auto;
-  width: 35px;
+  width: 50px;
   filter: var(--logo);
 }
 

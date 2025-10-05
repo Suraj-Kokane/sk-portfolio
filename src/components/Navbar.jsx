@@ -255,7 +255,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
             onClick={closeMenu}
           >
             <img
-              src="images\svglogo.svg"
+              src="images/svglogo.jpg"
               alt="Logo"
             />
           </a>
